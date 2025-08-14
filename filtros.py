@@ -8,7 +8,7 @@ def gaussian_filter(size, sigma):
                      np.exp(-((x - (size - 1) / 2) ** 2 + (y - (size - 1) / 2) ** 2) / (2 * sigma ** 2)),
         (size, size)
     )
-    return kernel / np.sum(kernel)  # Normaliza o filtro
+    return kernel / np.sum(kernel)  
 
 def conv(image, kernel):
     """Aplica a convolução da imagem com o kernel."""
